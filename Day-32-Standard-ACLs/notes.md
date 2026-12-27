@@ -22,8 +22,8 @@ ACLs help network administrators control which traffic is allowed to pass throug
 
 Suppose a company has two departments:
 
-- HR Network: 192.168.10.0/24
-- IT Network: 192.168.20.0/24
+- HR Network: 192.168.10.0/24-
+- IT Network: 192.168.20.0/24-
 
 The administrator wants to prevent HR devices from accessing a particular network while allowing other traffic.
 
