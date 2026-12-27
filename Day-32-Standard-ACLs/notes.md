@@ -41,9 +41,9 @@ A Standard ACL filters traffic based only on the source IPv4 address.
 
 It cannot filter based on:
 
-- Destination IP address
-- TCP or UDP port number
-- Specific application protocol
+- Destination IP address.
+- TCP or UDP port number.
+- Specific application protocol.
 
 Example:
 
